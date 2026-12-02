@@ -1,0 +1,12 @@
+    1  printf "O Teu Nome Completo\n123456\n" > identificacao.txt
+    2  git status
+    3  git add identificacao.txt
+    4  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+    5  git push
+    6  mkdir js css
+    7  cd js
+    8  echo "//ficheiro de script" > script.js
+    9  echo "" > ../css/style.css
+   10  cd ..
+   11  pwd
+   12  history > cmdsTarefa2.txt
